@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentBook | Přihlášení</title>
+    <link rel="stylesheet" href="/styless.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-layout">
+      <section class="hero-card">
+        <p class="eyebrow">Studentská sociální síť</p>
+        <h1>StudentBook</h1>
+        <p class="hero-copy">
+          Přihlas se a sleduj příspěvky, komentáře a lajky napříč celou zdí.
+        </p>
+      </section>
+
+      <section class="panel">
+        <form id="login-form" class="form-card">
+          <h2>Přihlášení</h2>
+          <label>Uživatelské jméno<input type="text" name="username" required /></label>
+          <label>Heslo<input type="password" name="password" required /></label>
+          <button type="submit">Přihlásit se</button>
+          <p id="login-message" class="form-message"></p>
+          <p class="switch-link">Nemáš účet? <a href="/register">Zaregistruj se</a></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="/scripts/common.js"></script>
+    <script src="/scripts/login.js"></script>
+  </body>
+</html>

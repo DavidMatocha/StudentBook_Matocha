@@ -1,7 +1,10 @@
 const express = require("express");
-const router = express.Router();
 const userController = require("../controllers/user.controller");
+const { isAuthenticated } = require("../middleware/auth.middleware");
 
-router.get("/", userController.getAllUsers);
+const router = express.Router();
+
+router.get("/", isAuthenticated, userController.getAllUsers);
+router.get("/:id", isAuthenticated, userController.getUserDetail);
 
 module.exports = router;

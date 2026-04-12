@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentBook | Zeď</title>
+    <link rel="stylesheet" href="/styless.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">StudentBook</p>
+        <h1>Zeď</h1>
+      </div>
+      <nav id="main-nav" class="main-nav"></nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="composer panel">
+        <h2>Nový příspěvek</h2>
+        <form id="post-form" enctype="multipart/form-data">
+          <label>Nadpis<input type="text" name="title" required /></label>
+          <label>Text příspěvku<textarea name="content" rows="5" required></textarea></label>
+          <label>Obrázek<input type="file" name="image" accept="image/*" /></label>
+          <button type="submit">Publikovat</button>
+          <p id="post-message" class="form-message"></p>
+        </form>
+      </section>
+
+      <section class="feed-section">
+        <div id="posts-list" class="feed"></div>
+      </section>
+    </main>
+
+    <script src="/scripts/common.js"></script>
+    <script src="/scripts/wall.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentBook | Detail uživatele</title>
+    <link rel="stylesheet" href="/styless.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">StudentBook</p>
+        <h1>Detail uživatele</h1>
+      </div>
+      <nav id="main-nav" class="main-nav"></nav>
+    </header>
+
+    <main class="page-shell">
+      <section id="user-profile" class="panel"></section>
+      <section class="panel">
+        <h2>Příspěvky uživatele</h2>
+        <div id="own-posts" class="feed"></div>
+      </section>
+      <section class="panel">
+        <h2>Příspěvky, kde uživatel reagoval</h2>
+        <div id="related-posts" class="feed"></div>
+      </section>
+    </main>
+
+    <script src="/scripts/common.js"></script>
+    <script src="/scripts/user-detail.js"></script>
+  </body>
+</html>
